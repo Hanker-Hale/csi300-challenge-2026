@@ -1,0 +1,80 @@
+[
+  {
+    "combo": "base",
+    "features": 200,
+    "folds": [
+      {
+        "year": 2020,
+        "mean_rankic": 0.07008,
+        "ir": 0.4849,
+        "positive_ratio": 0.708
+      },
+      {
+        "year": 2021,
+        "mean_rankic": 0.05429,
+        "ir": 0.3052,
+        "positive_ratio": 0.593
+      },
+      {
+        "year": 2022,
+        "mean_rankic": 0.04906,
+        "ir": 0.3219,
+        "positive_ratio": 0.633
+      }
+    ],
+    "average_mean_rankic": 0.05781,
+    "average_ir": 0.3707
+  },
+  {
+    "combo": "ext",
+    "features": 32,
+    "folds": [
+      {
+        "year": 2020,
+        "mean_rankic": 0.04336,
+        "ir": 0.2747,
+        "positive_ratio": 0.605
+      },
+      {
+        "year": 2021,
+        "mean_rankic": 0.04558,
+        "ir": 0.3047,
+        "positive_ratio": 0.613
+      },
+      {
+        "year": 2022,
+        "mean_rankic": 0.03634,
+        "ir": 0.2329,
+        "positive_ratio": 0.558
+      }
+    ],
+    "average_mean_rankic": 0.04176,
+    "average_ir": 0.2708
+  },
+  {
+    "combo": "base+ext",
+    "features": 232,
+    "folds": [
+      {
+        "year": 2020,
+        "mean_rankic": 0.0703,
+        "ir": 0.4768,
+        "positive_ratio": 0.72
+      },
+      {
+        "year": 2021,
+        "mean_rankic": 0.05227,
+        "ir": 0.2964,
+        "positive_ratio": 0.597
+      },
+      {
+        "year": 2022,
+        "mean_rankic": 0.05245,
+        "ir": 0.3465,
+        "positive_ratio": 0.646
+      }
+    ],
+    "average_mean_rankic": 0.05834,
+    "average_ir": 0.3732
+  }
+]

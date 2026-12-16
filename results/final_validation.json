@@ -1,0 +1,11 @@
+{
+  "days": 240,
+  "mean_rankic": 0.11696104364813804,
+  "std": 0.1398031658655746,
+  "rankicir": 0.8366122678552215,
+  "positive_ratio": 0.8083333333333333,
+  "avg_seconds_per_day": 13.054726843991556,
+  "format_problems": [],
+  "problem_count": 0,
+  "caveat": "The packaged models were trained on the full 2016-2022 window, so this 2022 number is IN-SAMPLE for them. The honest out-of-sample figure for the same configuration is the walk-forward fold 2022 = 0.0502 (trained on 2016-2021 only). This run is the end-to-end interface/format check."
+}

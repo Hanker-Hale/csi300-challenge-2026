@@ -1,0 +1,83 @@
+{
+  "full_year": {
+    "days": 240.0,
+    "mean_rankic": 0.04906,
+    "std": 0.15239,
+    "rankicir": 0.32193,
+    "positive_ratio": 0.63333,
+    "t_stat": 4.98738,
+    "monthly_ir": 1.4254
+  },
+  "H1": {
+    "days": 117.0,
+    "mean_rankic": 0.05639,
+    "std": 0.16534,
+    "rankicir": 0.34108,
+    "positive_ratio": 0.63248,
+    "t_stat": 3.68931,
+    "monthly_ir": 1.88993
+  },
+  "H2": {
+    "days": 123.0,
+    "mean_rankic": 0.04208,
+    "std": 0.13928,
+    "rankicir": 0.30214,
+    "positive_ratio": 0.63415,
+    "t_stat": 3.35088,
+    "monthly_ir": 1.04601
+  },
+  "Q1": {
+    "days": 58.0,
+    "mean_rankic": 0.0483,
+    "std": 0.15995,
+    "rankicir": 0.30197,
+    "positive_ratio": 0.60345,
+    "t_stat": 2.29974,
+    "monthly_ir": 2.87498
+  },
+  "Q2": {
+    "days": 59.0,
+    "mean_rankic": 0.06435,
+    "std": 0.17148,
+    "rankicir": 0.37528,
+    "positive_ratio": 0.66102,
+    "t_stat": 2.88261,
+    "monthly_ir": 1.49846
+  },
+  "Q3": {
+    "days": 65.0,
+    "mean_rankic": 0.02617,
+    "std": 0.13978,
+    "rankicir": 0.18721,
+    "positive_ratio": 0.56923,
+    "t_stat": 1.50937,
+    "monthly_ir": 1.53153
+  },
+  "Q4": {
+    "days": 58.0,
+    "mean_rankic": 0.05992,
+    "std": 0.13774,
+    "rankicir": 0.435,
+    "positive_ratio": 0.7069,
+    "t_stat": 3.31287,
+    "monthly_ir": 1.03904
+  },
+  "last_2_months": {
+    "days": 42.0,
+    "mean_rankic": 0.08151,
+    "std": 0.13879,
+    "rankicir": 0.58729,
+    "positive_ratio": 0.7619,
+    "t_stat": 3.80609,
+    "monthly_ir": 2.03984
+  },
+  "last_month": {
+    "days": 20.0,
+    "mean_rankic": 0.11161,
+    "std": 0.14969,
+    "rankicir": 0.74561,
+    "positive_ratio": 0.8,
+    "t_stat": 3.33446,
+    "monthly_ir": NaN
+  }
+}

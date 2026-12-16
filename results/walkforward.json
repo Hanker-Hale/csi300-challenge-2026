@@ -1,0 +1,1521 @@
+[
+  {
+    "tag": "baseline-regression",
+    "feature_set": "baseline",
+    "objective": "regression",
+    "feature_count": 49,
+    "rounds": 500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.034882217999152074,
+        "std": 0.12840084708119512,
+        "rankicir": 0.27166657223915414,
+        "positive_ratio": 0.6008230452674898,
+        "t_stat": 4.234862752526661,
+        "monthly_ir": 1.1334738017697037
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.024702758244641805,
+        "std": 0.13899077815366268,
+        "rankicir": 0.17772947653643192,
+        "positive_ratio": 0.588477366255144,
+        "t_stat": 2.7705283502734863,
+        "monthly_ir": 1.098909720008452
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.023142091182160478,
+        "std": 0.1290405033141471,
+        "rankicir": 0.17933974672914454,
+        "positive_ratio": 0.5833333333333334,
+        "t_stat": 2.7783194095801313,
+        "monthly_ir": 0.9344764383689598
+      }
+    ],
+    "avg_mean_rankic": 0.027575689141984785,
+    "avg_ir": 0.20957859850157687
+  },
+  {
+    "tag": "mine-regression",
+    "feature_set": "mine",
+    "objective": "regression",
+    "feature_count": 200,
+    "rounds": 500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.0372173814282496,
+        "std": 0.149678704162565,
+        "rankicir": 0.24864847432022166,
+        "positive_ratio": 0.6049382716049383,
+        "t_stat": 3.876046116723983,
+        "monthly_ir": 1.1344035964937789
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.018575022274175908,
+        "std": 0.1526570660251986,
+        "rankicir": 0.1216781034630247,
+        "positive_ratio": 0.5308641975308642,
+        "t_stat": 1.8967739162992319,
+        "monthly_ir": 0.8493309953330783
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.009269649008015524,
+        "std": 0.1507454291930145,
+        "rankicir": 0.061492073475386516,
+        "positive_ratio": 0.525,
+        "t_stat": 0.9526311059757392,
+        "monthly_ir": 0.2907148628488515
+      }
+    ],
+    "avg_mean_rankic": 0.021687350903480344,
+    "avg_ir": 0.1439395504195443
+  },
+  {
+    "tag": "curated-regression",
+    "feature_set": "curated",
+    "objective": "regression",
+    "feature_count": 23,
+    "rounds": 500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.03433573390556683,
+        "std": 0.1196955993044633,
+        "rankicir": 0.286858782654397,
+        "positive_ratio": 0.6172839506172839,
+        "t_stat": 4.471685875392961,
+        "monthly_ir": 0.9734693196320748
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.03054899598181513,
+        "std": 0.13342884094182875,
+        "rankicir": 0.22895346887659498,
+        "positive_ratio": 0.6049382716049383,
+        "t_stat": 3.5690313659706194,
+        "monthly_ir": 1.9584020732829248
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.01953985878546373,
+        "std": 0.13434975441112348,
+        "rankicir": 0.14544022704849788,
+        "positive_ratio": 0.5708333333333333,
+        "t_stat": 2.2531503089098313,
+        "monthly_ir": 0.6883728857827934
+      }
+    ],
+    "avg_mean_rankic": 0.02814152955761523,
+    "avg_ir": 0.22041749285982995
+  },
+  {
+    "tag": "baseline-lambdarank",
+    "feature_set": "baseline",
+    "objective": "lambdarank",
+    "feature_count": 49,
+    "rounds": 500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.03943420650268985,
+        "std": 0.14842009048772198,
+        "rankicir": 0.26569318461608155,
+        "positive_ratio": 0.5843621399176955,
+        "t_stat": 4.141746854818479,
+        "monthly_ir": 1.410970048318694
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.03830204166309931,
+        "std": 0.17582395370785608,
+        "rankicir": 0.21784313715718653,
+        "positive_ratio": 0.588477366255144,
+        "t_stat": 3.3958384347279837,
+        "monthly_ir": 1.3598111127031678
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04358661613673367,
+        "std": 0.16049019942932843,
+        "rankicir": 0.27158428546863983,
+        "positive_ratio": 0.5833333333333334,
+        "t_stat": 4.207365658846732,
+        "monthly_ir": 1.7708347953094012
+      }
+    ],
+    "avg_mean_rankic": 0.04044095476750761,
+    "avg_ir": 0.25170686908063594
+  },
+  {
+    "tag": "curated-lambdarank",
+    "feature_set": "curated",
+    "objective": "lambdarank",
+    "feature_count": 23,
+    "rounds": 500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.05054124034353162,
+        "std": 0.14755173474065117,
+        "rankicir": 0.34253233574221936,
+        "positive_ratio": 0.6090534979423868,
+        "t_stat": 5.339550678666884,
+        "monthly_ir": 1.64153050836901
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05130278208560598,
+        "std": 0.1555733134672736,
+        "rankicir": 0.32976595369872375,
+        "positive_ratio": 0.6255144032921811,
+        "t_stat": 5.140542477713359,
+        "monthly_ir": 3.1724143061806966
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.037402487369547814,
+        "std": 0.1621951086569079,
+        "rankicir": 0.2306018207285491,
+        "positive_ratio": 0.5708333333333333,
+        "t_stat": 3.572468045147116,
+        "monthly_ir": 1.1777369154282031
+      }
+    ],
+    "avg_mean_rankic": 0.046415503266228474,
+    "avg_ir": 0.3009667033898307
+  },
+  {
+    "tag": "mine-lambdarank-r500",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06162852384962532,
+        "std": 0.14959687271097633,
+        "rankicir": 0.4119639851609242,
+        "positive_ratio": 0.691358024691358,
+        "t_stat": 6.421882978685446,
+        "monthly_ir": 2.3398353050181835
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05527701261696197,
+        "std": 0.18059385353067609,
+        "rankicir": 0.30608468414774975,
+        "positive_ratio": 0.6090534979423868,
+        "t_stat": 4.7713880192631715,
+        "monthly_ir": 2.0349117183618457
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04260723451610266,
+        "std": 0.1615620757767453,
+        "rankicir": 0.26372051925712753,
+        "positive_ratio": 0.5916666666666667,
+        "t_stat": 4.085540716544109,
+        "monthly_ir": 1.2937335557342682
+      }
+    ],
+    "avg_mean_rankic": 0.05317092366089665,
+    "avg_ir": 0.32725639618860053
+  },
+  {
+    "tag": "curated-lambdarank-r300",
+    "feature_set": "curated",
+    "objective": "lambdarank",
+    "feature_count": 23,
+    "rounds": 300,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.048649621453552096,
+        "std": 0.15133503880986765,
+        "rankicir": 0.3214696466604398,
+        "positive_ratio": 0.6049382716049383,
+        "t_stat": 5.011215849963867,
+        "monthly_ir": 1.5364903748758405
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.051335754988008644,
+        "std": 0.1576197143477508,
+        "rankicir": 0.3256937445956055,
+        "positive_ratio": 0.6337448559670782,
+        "t_stat": 5.0770630201225515,
+        "monthly_ir": 3.3192730660865095
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.03821042362487058,
+        "std": 0.1642874895459736,
+        "rankicir": 0.2325826740092581,
+        "positive_ratio": 0.5666666666666667,
+        "t_stat": 3.603155292216981,
+        "monthly_ir": 1.2096959642904574
+      }
+    ],
+    "avg_mean_rankic": 0.04606526668881045,
+    "avg_ir": 0.2932486884217678
+  },
+  {
+    "tag": "curated-lambdarank-r800",
+    "feature_set": "curated",
+    "objective": "lambdarank",
+    "feature_count": 23,
+    "rounds": 800,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.05362954159638431,
+        "std": 0.14489025715101655,
+        "rankicir": 0.370139046274776,
+        "positive_ratio": 0.6213991769547325,
+        "t_stat": 5.769896706116999,
+        "monthly_ir": 1.7819492829982675
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04944389711525351,
+        "std": 0.15423504099320176,
+        "rankicir": 0.32057499253644217,
+        "positive_ratio": 0.6090534979423868,
+        "t_stat": 4.997269572382184,
+        "monthly_ir": 2.9699616583102904
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.0377231584104086,
+        "std": 0.15819261971799287,
+        "rankicir": 0.2384634534636129,
+        "positive_ratio": 0.575,
+        "t_stat": 3.6942599357747206,
+        "monthly_ir": 1.1991599505882766
+      }
+    ],
+    "avg_mean_rankic": 0.04693219904068214,
+    "avg_ir": 0.30972583075827703
+  },
+  {
+    "tag": "curated-lambdarank-r1500",
+    "feature_set": "curated",
+    "objective": "lambdarank",
+    "feature_count": 23,
+    "rounds": 1500,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.05767948675589127,
+        "std": 0.14251866576789676,
+        "rankicir": 0.4047153153245695,
+        "positive_ratio": 0.6378600823045267,
+        "t_stat": 6.308887398690721,
+        "monthly_ir": 1.824441907412808
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04661731256464622,
+        "std": 0.1544999844037174,
+        "rankicir": 0.3017302088706526,
+        "positive_ratio": 0.6090534979423868,
+        "t_stat": 4.7035084674810586,
+        "monthly_ir": 2.5678005709030587
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.03823225017555023,
+        "std": 0.1529087646298817,
+        "rankicir": 0.2500330852066724,
+        "positive_ratio": 0.5666666666666667,
+        "t_stat": 3.873495900025209,
+        "monthly_ir": 1.205569687826438
+      }
+    ],
+    "avg_mean_rankic": 0.047509683165362575,
+    "avg_ir": 0.3188262031339648
+  },
+  {
+    "tag": "curated-regression-r800",
+    "feature_set": "curated",
+    "objective": "regression",
+    "feature_count": 23,
+    "rounds": 800,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.036707327297187606,
+        "std": 0.12065942196863662,
+        "rankicir": 0.3042226350688888,
+        "positive_ratio": 0.6131687242798354,
+        "t_stat": 4.742361546766206,
+        "monthly_ir": 1.0334766304156606
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.03161945099062371,
+        "std": 0.12930162439827825,
+        "rankicir": 0.2445402456293097,
+        "positive_ratio": 0.6255144032921811,
+        "t_stat": 3.8120051693280375,
+        "monthly_ir": 2.239844662323034
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.02010237009469394,
+        "std": 0.13373468249449108,
+        "rankicir": 0.15031530878702326,
+        "positive_ratio": 0.5791666666666667,
+        "t_stat": 2.3286747504486662,
+        "monthly_ir": 0.7032302712814333
+      }
+    ],
+    "avg_mean_rankic": 0.029476382794168417,
+    "avg_ir": 0.2330260631617406
+  },
+  {
+    "tag": "A-lr02-l15-md200-ff40",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.02,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.4,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06095745357165294,
+        "std": 0.1509110969903805,
+        "rankicir": 0.4039295637453258,
+        "positive_ratio": 0.6666666666666666,
+        "t_stat": 6.296638743774323,
+        "monthly_ir": 2.229817865018039
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.048545742609103014,
+        "std": 0.18968776023683157,
+        "rankicir": 0.255924486369031,
+        "positive_ratio": 0.6008230452674898,
+        "t_stat": 3.989467919629172,
+        "monthly_ir": 1.666730249726746
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04745142310425775,
+        "std": 0.16503506868844833,
+        "rankicir": 0.2875232729707654,
+        "positive_ratio": 0.6125,
+        "t_stat": 4.454291391451295,
+        "monthly_ir": 1.4723550412334265
+      }
+    ],
+    "avg_mean_rankic": 0.0523182064283379,
+    "avg_ir": 0.31579244102837406
+  },
+  {
+    "tag": "B-lr03-l15-md200-ff40",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.4,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.0625587118044804,
+        "std": 0.1468517064201709,
+        "rankicir": 0.42599921600834467,
+        "positive_ratio": 0.6707818930041153,
+        "t_stat": 6.6406705749986585,
+        "monthly_ir": 2.3077004334014584
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04976421107955774,
+        "std": 0.18390256616637918,
+        "rankicir": 0.2706009606985874,
+        "positive_ratio": 0.6090534979423868,
+        "t_stat": 4.21825151256212,
+        "monthly_ir": 1.6878633717999603
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.046204527175847464,
+        "std": 0.15823107624323418,
+        "rankicir": 0.2920066542732824,
+        "positive_ratio": 0.5875,
+        "t_stat": 4.523747635928677,
+        "monthly_ir": 1.4832266182108442
+      }
+    ],
+    "avg_mean_rankic": 0.0528424833532952,
+    "avg_ir": 0.32953561032673817
+  },
+  {
+    "tag": "C-lr03-l31-md100-ff40",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.03,
+    "num_leaves": 31,
+    "min_data": 100,
+    "feature_fraction": 0.4,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06696954695669721,
+        "std": 0.14534586086523235,
+        "rankicir": 0.46075991815682144,
+        "positive_ratio": 0.6954732510288066,
+        "t_stat": 7.182536295050031,
+        "monthly_ir": 2.3790202882700537
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04513169862576894,
+        "std": 0.18332736827870194,
+        "rankicir": 0.24618091150011953,
+        "positive_ratio": 0.5802469135802469,
+        "t_stat": 3.837580619146419,
+        "monthly_ir": 1.549515978751647
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.046941807940802854,
+        "std": 0.15030935954606564,
+        "rankicir": 0.3123012970221358,
+        "positive_ratio": 0.6083333333333333,
+        "t_stat": 4.838150889462833,
+        "monthly_ir": 1.5068257579382387
+      }
+    ],
+    "avg_mean_rankic": 0.053014351174423,
+    "avg_ir": 0.33974737555969226
+  },
+  {
+    "tag": "D-lr03-l7-md400-ff60",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.03,
+    "num_leaves": 7,
+    "min_data": 400,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.05649623496660399,
+        "std": 0.15026584664126744,
+        "rankicir": 0.37597522144522,
+        "positive_ratio": 0.654320987654321,
+        "t_stat": 5.860873673370728,
+        "monthly_ir": 2.2537492843385785
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.053652219326694,
+        "std": 0.18123680582574328,
+        "rankicir": 0.2960337944726298,
+        "positive_ratio": 0.6049382716049383,
+        "t_stat": 4.6147101550559775,
+        "monthly_ir": 1.975736421842249
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04468798463860094,
+        "std": 0.16369102898131077,
+        "rankicir": 0.27300203875988305,
+        "positive_ratio": 0.6041666666666666,
+        "t_stat": 4.229329398390795,
+        "monthly_ir": 1.3458474265263118
+      }
+    ],
+    "avg_mean_rankic": 0.05161214631063298,
+    "avg_ir": 0.31500368489257763
+  },
+  {
+    "tag": "E-lr05-l15-md200-ff60",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06669846047421711,
+        "std": 0.145480601045524,
+        "rankicir": 0.4584697890638061,
+        "positive_ratio": 0.7078189300411523,
+        "t_stat": 7.146836715545084,
+        "monthly_ir": 2.3482640466597324
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05457004033263899,
+        "std": 0.17978852885980717,
+        "rankicir": 0.3035234821638193,
+        "positive_ratio": 0.6131687242798354,
+        "t_stat": 4.7314628315816485,
+        "monthly_ir": 2.015561764727188
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.0495546263234267,
+        "std": 0.15557451991453977,
+        "rankicir": 0.3185266221656866,
+        "positive_ratio": 0.5875,
+        "t_stat": 4.934593211885626,
+        "monthly_ir": 1.503414334896339
+      }
+    ],
+    "avg_mean_rankic": 0.05694104237676093,
+    "avg_ir": 0.3601732977977707
+  },
+  {
+    "tag": "F-lr03-l15-md500-ff30",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 500,
+    "feature_fraction": 0.3,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06258535829435677,
+        "std": 0.1452228274338331,
+        "rankicir": 0.4309608854219018,
+        "positive_ratio": 0.6707818930041153,
+        "t_stat": 6.718015346630431,
+        "monthly_ir": 2.3917940761129715
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.0471516203057631,
+        "std": 0.19174508069500923,
+        "rankicir": 0.2459078487690786,
+        "positive_ratio": 0.5925925925925926,
+        "t_stat": 3.8333239924320712,
+        "monthly_ir": 1.4722921306527976
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04442183240439778,
+        "std": 0.1600279205429445,
+        "rankicir": 0.2775880124773408,
+        "positive_ratio": 0.5791666666666667,
+        "t_stat": 4.30037499772623,
+        "monthly_ir": 1.3082312595904202
+      }
+    ],
+    "avg_mean_rankic": 0.05138627033483922,
+    "avg_ir": 0.3181522488894404
+  },
+  {
+    "tag": "G-r900-ff40",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 900,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.4,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06399876110280725,
+        "std": 0.1452570851115988,
+        "rankicir": 0.4405896005254269,
+        "positive_ratio": 0.691358024691358,
+        "t_stat": 6.868112160568633,
+        "monthly_ir": 2.297945738821431
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04939686651329338,
+        "std": 0.1834230814018989,
+        "rankicir": 0.26930561920426876,
+        "positive_ratio": 0.6090534979423868,
+        "t_stat": 4.198059137030313,
+        "monthly_ir": 1.6615469475535476
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.046994774890802136,
+        "std": 0.1558761940278455,
+        "rankicir": 0.3014878261808667,
+        "positive_ratio": 0.6041666666666666,
+        "t_stat": 4.670629319531093,
+        "monthly_ir": 1.5330308659506318
+      }
+    ],
+    "avg_mean_rankic": 0.05346346750230092,
+    "avg_ir": 0.33712768197018744
+  },
+  {
+    "tag": "G-r1200-ff40",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 1200,
+    "learning_rate": 0.03,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.4,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06495145975583229,
+        "std": 0.1451414641404644,
+        "rankicir": 0.4475045097586575,
+        "positive_ratio": 0.6995884773662552,
+        "t_stat": 6.975904927663777,
+        "monthly_ir": 2.3440293226641975
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.048575207414742666,
+        "std": 0.18336757174125062,
+        "rankicir": 0.26490620426215267,
+        "positive_ratio": 0.6049382716049383,
+        "t_stat": 4.129479045200407,
+        "monthly_ir": 1.6350256980207176
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04869886860250933,
+        "std": 0.15491056315224488,
+        "rankicir": 0.3143676429259925,
+        "positive_ratio": 0.6166666666666667,
+        "t_stat": 4.870162582555396,
+        "monthly_ir": 1.5779090030241065
+      }
+    ],
+    "avg_mean_rankic": 0.054075178591028096,
+    "avg_ir": 0.3422594523156009
+  },
+  {
+    "tag": "H1-lr05-ff70",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.7,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06634183262636029,
+        "std": 0.14602208905287312,
+        "rankicir": 0.4543273764720527,
+        "positive_ratio": 0.7037037037037037,
+        "t_stat": 7.082262893871614,
+        "monthly_ir": 2.3746505357929224
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.051238984833562276,
+        "std": 0.18036005652461798,
+        "rankicir": 0.2840927521364382,
+        "positive_ratio": 0.6049382716049383,
+        "t_stat": 4.428567726861444,
+        "monthly_ir": 1.8124750713513058
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04786888071997167,
+        "std": 0.1545684802014871,
+        "rankicir": 0.3096936753054205,
+        "positive_ratio": 0.6166666666666667,
+        "t_stat": 4.797753787534643,
+        "monthly_ir": 1.4295782682048777
+      }
+    ],
+    "avg_mean_rankic": 0.055149899393298084,
+    "avg_ir": 0.34937126797130375
+  },
+  {
+    "tag": "H2-lr05-ff50",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.5,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06714408237678307,
+        "std": 0.14730831190068522,
+        "rankicir": 0.45580647493979426,
+        "positive_ratio": 0.6954732510288066,
+        "t_stat": 7.105319757131345,
+        "monthly_ir": 2.2978428391836214
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05216746988875528,
+        "std": 0.1775165626943186,
+        "rankicir": 0.2938738171636809,
+        "positive_ratio": 0.6008230452674898,
+        "t_stat": 4.581039441075319,
+        "monthly_ir": 1.9484433092436084
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04584595629895796,
+        "std": 0.15327615040679404,
+        "rankicir": 0.2991069137454395,
+        "positive_ratio": 0.6041666666666666,
+        "t_stat": 4.633744382686343,
+        "monthly_ir": 1.446548818209971
+      }
+    ],
+    "avg_mean_rankic": 0.055052502854832104,
+    "avg_ir": 0.34959573528297155
+  },
+  {
+    "tag": "I-lr05-ff60-r2000",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 2000,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07312899561184986,
+        "std": 0.14397105464995005,
+        "rankicir": 0.5079423484786929,
+        "positive_ratio": 0.7078189300411523,
+        "t_stat": 7.9180375939285685,
+        "monthly_ir": 2.1744711379888266
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04927609120235336,
+        "std": 0.17577968129829838,
+        "rankicir": 0.2803287094299128,
+        "positive_ratio": 0.5925925925925926,
+        "t_stat": 4.369892107975394,
+        "monthly_ir": 1.8805719871119708
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04858717809253634,
+        "std": 0.15392445921956247,
+        "rankicir": 0.3156559934586493,
+        "positive_ratio": 0.625,
+        "t_stat": 4.890121623183624,
+        "monthly_ir": 1.2772542069026547
+      }
+    ],
+    "avg_mean_rankic": 0.05699742163557986,
+    "avg_ir": 0.367975683789085
+  },
+  {
+    "tag": "H3-lr05-ff60-r1200",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 1200,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07054252966765669,
+        "std": 0.14573421287391103,
+        "rankicir": 0.4840492035229226,
+        "positive_ratio": 0.7242798353909465,
+        "t_stat": 7.54558032478455,
+        "monthly_ir": 2.266058448520004
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05225274267545624,
+        "std": 0.17682698394883906,
+        "rankicir": 0.29550208632509617,
+        "positive_ratio": 0.588477366255144,
+        "t_stat": 4.606421645319039,
+        "monthly_ir": 2.036881385493301
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.05014830446814355,
+        "std": 0.15205029447108617,
+        "rankicir": 0.3298139253369202,
+        "positive_ratio": 0.625,
+        "t_stat": 5.109455360708754,
+        "monthly_ir": 1.4420658483669024
+      }
+    ],
+    "avg_mean_rankic": 0.05764785893708549,
+    "avg_ir": 0.3697884050616464
+  },
+  {
+    "tag": "H4-lr05-l7",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.05,
+    "num_leaves": 7,
+    "min_data": 400,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.05968687970375099,
+        "std": 0.1496039670049682,
+        "rankicir": 0.3989658890647522,
+        "positive_ratio": 0.6625514403292181,
+        "t_stat": 6.219262713123353,
+        "monthly_ir": 2.377323117818212
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05269441201456962,
+        "std": 0.18158128436407864,
+        "rankicir": 0.29019737468601087,
+        "positive_ratio": 0.5925925925925926,
+        "t_stat": 4.52372937461346,
+        "monthly_ir": 1.9054278898213621
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04404446632042238,
+        "std": 0.15312768776658386,
+        "rankicir": 0.2876322823313338,
+        "positive_ratio": 0.5875,
+        "t_stat": 4.455980157203543,
+        "monthly_ir": 1.3488748242640762
+      }
+    ],
+    "avg_mean_rankic": 0.05214191934624767,
+    "avg_ir": 0.325598515360699
+  },
+  {
+    "tag": "H5-lr05-l31",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_data": 100,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07315621834727914,
+        "std": 0.143948092585454,
+        "rankicir": 0.5082124884972016,
+        "positive_ratio": 0.7037037037037037,
+        "t_stat": 7.922248660063501,
+        "monthly_ir": 2.225121235909843
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04766204262424276,
+        "std": 0.1790209780329767,
+        "rankicir": 0.2662371926906976,
+        "positive_ratio": 0.6008230452674898,
+        "t_stat": 4.150227101443143,
+        "monthly_ir": 1.8203755158168407
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04871358813131486,
+        "std": 0.15438773745074263,
+        "rankicir": 0.31552757321064384,
+        "positive_ratio": 0.625,
+        "t_stat": 4.888132145256261,
+        "monthly_ir": 1.4094338518615208
+      }
+    ],
+    "avg_mean_rankic": 0.05651061636761225,
+    "avg_ir": 0.36332575146618096
+  },
+  {
+    "tag": "I-lr05-ff60-r2500",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 2500,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07375474240073351,
+        "std": 0.14322735921265747,
+        "rankicir": 0.5149486997887451,
+        "positive_ratio": 0.7078189300411523,
+        "t_stat": 8.027255801930755,
+        "monthly_ir": 2.2192213163161294
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.048248661801694764,
+        "std": 0.17360301897155414,
+        "rankicir": 0.27792524627466636,
+        "positive_ratio": 0.588477366255144,
+        "t_stat": 4.332425825284336,
+        "monthly_ir": 1.8129418072308912
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.048629496221841234,
+        "std": 0.15428419232216753,
+        "rankicir": 0.31519428847445286,
+        "positive_ratio": 0.6166666666666667,
+        "t_stat": 4.882968920325009,
+        "monthly_ir": 1.2679934674937412
+      }
+    ],
+    "avg_mean_rankic": 0.0568776334747565,
+    "avg_ir": 0.36935607817928817
+  },
+  {
+    "tag": "H6-curated-lr05",
+    "feature_set": "curated",
+    "objective": "lambdarank",
+    "feature_count": 23,
+    "rounds": 700,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.058003310134993054,
+        "std": 0.14247742331784405,
+        "rankicir": 0.4071052717285395,
+        "positive_ratio": 0.6460905349794238,
+        "t_stat": 6.346143131966677,
+        "monthly_ir": 1.9461043225406565
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04687358105676649,
+        "std": 0.15746626611205247,
+        "rankicir": 0.29767379524584275,
+        "positive_ratio": 0.6131687242798354,
+        "t_stat": 4.640275237028891,
+        "monthly_ir": 2.487475734583527
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.03974810952530436,
+        "std": 0.15285059534533724,
+        "rankicir": 0.26004550021870027,
+        "positive_ratio": 0.5833333333333334,
+        "t_stat": 4.028607566412814,
+        "monthly_ir": 1.2643664656992837
+      }
+    ],
+    "avg_mean_rankic": 0.048208333572354635,
+    "avg_ir": 0.3216081890643609
+  },
+  {
+    "tag": "H7-lr05-r1500",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 1500,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.0711738740139263,
+        "std": 0.14518346562906415,
+        "rankicir": 0.4902340201450465,
+        "positive_ratio": 0.7160493827160493,
+        "t_stat": 7.6419920744096865,
+        "monthly_ir": 2.2077399395191803
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.0509021719574519,
+        "std": 0.17651498938355983,
+        "rankicir": 0.28837308454775795,
+        "positive_ratio": 0.5802469135802469,
+        "t_stat": 4.495291505748651,
+        "monthly_ir": 1.9480214258585504
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.049799675014728054,
+        "std": 0.15182730918453127,
+        "rankicir": 0.32800209186478707,
+        "positive_ratio": 0.6208333333333333,
+        "t_stat": 5.081386557254062,
+        "monthly_ir": 1.3676639889328532
+      }
+    ],
+    "avg_mean_rankic": 0.057291906995368756,
+    "avg_ir": 0.36886973218586383
+  },
+  {
+    "tag": "H8-lr04-ff60",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 700,
+    "learning_rate": 0.04,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.06797620710285104,
+        "std": 0.14805453367389357,
+        "rankicir": 0.45912952083302044,
+        "positive_ratio": 0.7037037037037037,
+        "t_stat": 7.157120916037902,
+        "monthly_ir": 2.410984883798516
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.05442428857585459,
+        "std": 0.1796849615566948,
+        "rankicir": 0.30288727617687944,
+        "positive_ratio": 0.6213991769547325,
+        "t_stat": 4.721545361740515,
+        "monthly_ir": 1.9787251956352898
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.041221741203084535,
+        "std": 0.15656786634626182,
+        "rankicir": 0.2632835342593192,
+        "positive_ratio": 0.5791666666666667,
+        "t_stat": 4.078770974067893,
+        "monthly_ir": 1.2400451914992519
+      }
+    ],
+    "avg_mean_rankic": 0.05454074562726339,
+    "avg_ir": 0.3417667770897397
+  },
+  {
+    "tag": "J-r1600",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 1600,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07140962774819211,
+        "std": 0.14495653921369822,
+        "rankicir": 0.4926278464948616,
+        "positive_ratio": 0.7160493827160493,
+        "t_stat": 7.679308134171077,
+        "monthly_ir": 2.178841487698399
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.050595635465921766,
+        "std": 0.1775649173568553,
+        "rankicir": 0.28494162145914687,
+        "positive_ratio": 0.5843621399176955,
+        "t_stat": 4.441800290024706,
+        "monthly_ir": 1.898795014268718
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04964130998488362,
+        "std": 0.1520741889069817,
+        "rankicir": 0.3264282409899777,
+        "positive_ratio": 0.6208333333333333,
+        "t_stat": 5.057004564343861,
+        "monthly_ir": 1.344043564201875
+      }
+    ],
+    "avg_mean_rankic": 0.057215524399665825,
+    "avg_ir": 0.367999236314662
+  },
+  {
+    "tag": "J-r2400",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 2400,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07362137075964577,
+        "std": 0.1430827784443041,
+        "rankicir": 0.5145369104521783,
+        "positive_ratio": 0.7078189300411523,
+        "t_stat": 8.020836641454217,
+        "monthly_ir": 2.2012406348478653
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04831890492028718,
+        "std": 0.1737420535673905,
+        "rankicir": 0.2781071359994338,
+        "positive_ratio": 0.588477366255144,
+        "t_stat": 4.335261205486383,
+        "monthly_ir": 1.8066293840069187
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.04862446759057422,
+        "std": 0.15423015783633162,
+        "rankicir": 0.315272111970308,
+        "positive_ratio": 0.6083333333333333,
+        "t_stat": 4.8841745567385715,
+        "monthly_ir": 1.2713436239161988
+      }
+    ],
+    "avg_mean_rankic": 0.0568549144235024,
+    "avg_ir": 0.36930538614064007
+  },
+  {
+    "tag": "J-r3200",
+    "feature_set": "mine",
+    "objective": "lambdarank",
+    "feature_count": 200,
+    "rounds": 3200,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "min_data": 200,
+    "feature_fraction": 0.6,
+    "lambda_l2": 20.0,
+    "folds": [
+      {
+        "year": 2020,
+        "train_rows": 292188,
+        "days": 243,
+        "mean_rankic": 0.07377435162125467,
+        "std": 0.14255969403044633,
+        "rankicir": 0.5174979654873471,
+        "positive_ratio": 0.7078189300411523,
+        "t_stat": 8.066994921338495,
+        "monthly_ir": 2.1188216042311536
+      },
+      {
+        "year": 2021,
+        "train_rows": 365008,
+        "days": 243,
+        "mean_rankic": 0.04680725777739779,
+        "std": 0.17410817664814113,
+        "rankicir": 0.26884008941171994,
+        "positive_ratio": 0.588477366255144,
+        "t_stat": 4.190802245752129,
+        "monthly_ir": 1.6914538045578622
+      },
+      {
+        "year": 2022,
+        "train_rows": 437808,
+        "days": 240,
+        "mean_rankic": 0.049026004587679604,
+        "std": 0.1525374300328303,
+        "rankicir": 0.32140311120442927,
+        "positive_ratio": 0.6333333333333333,
+        "t_stat": 4.97915558845602,
+        "monthly_ir": 1.2830718702654482
+      }
+    ],
+    "avg_mean_rankic": 0.056535871328777354,
+    "avg_ir": 0.36924705536783214
+  }
+]

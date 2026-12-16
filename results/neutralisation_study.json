@@ -1,0 +1,68 @@
+{
+  "base": {
+    "folds": [
+      {
+        "year": 2020,
+        "mean_rankic": 0.06704,
+        "ir": 0.4655
+      },
+      {
+        "year": 2021,
+        "mean_rankic": 0.0545,
+        "ir": 0.3153
+      },
+      {
+        "year": 2022,
+        "mean_rankic": 0.05372,
+        "ir": 0.3537
+      }
+    ],
+    "average_mean_rankic": 0.05842,
+    "average_ir": 0.3782,
+    "seconds": 212.1
+  },
+  "label_neutral": {
+    "folds": [
+      {
+        "year": 2020,
+        "mean_rankic": 0.06155,
+        "ir": 0.4896
+      },
+      {
+        "year": 2021,
+        "mean_rankic": 0.05394,
+        "ir": 0.3872
+      },
+      {
+        "year": 2022,
+        "mean_rankic": 0.04819,
+        "ir": 0.3366
+      }
+    ],
+    "average_mean_rankic": 0.05456,
+    "average_ir": 0.4045,
+    "seconds": 24680.0
+  },
+  "label_winsor_neutral": {
+    "folds": [
+      {
+        "year": 2020,
+        "mean_rankic": 0.0591,
+        "ir": 0.4689
+      },
+      {
+        "year": 2021,
+        "mean_rankic": 0.05732,
+        "ir": 0.4465
+      },
+      {
+        "year": 2022,
+        "mean_rankic": 0.04972,
+        "ir": 0.3602
+      }
+    ],
+    "average_mean_rankic": 0.05538,
+    "average_ir": 0.4252,
+    "seconds": 1786.1
+  }
+}

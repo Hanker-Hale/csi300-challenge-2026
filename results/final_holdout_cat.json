@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "cat400_mine",
+    "feature_set": "mine",
+    "features": 200,
+    "iterations": 400,
+    "seeds": [
+      42,
+      202,
+      777
+    ],
+    "days": 240,
+    "mean_rankic": 0.05304272925950511,
+    "std": 0.16491013411807826,
+    "rankicir": 0.3216462683944316,
+    "positive_ratio": 0.625,
+    "t_stat": 4.9829225634455785,
+    "monthly_ir": 1.5120202187458298,
+    "by_year": {
+      "2022": 0.05304
+    }
+  }
+]

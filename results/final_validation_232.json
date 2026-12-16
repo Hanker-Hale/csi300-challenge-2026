@@ -1,0 +1,11 @@
+{
+  "days": 240,
+  "mean_rankic": 0.13167386818541388,
+  "std": 0.138497478301574,
+  "rankicir": 0.9507311598749696,
+  "positive_ratio": 0.8333333333333334,
+  "avg_seconds_per_day": 9.941343038535315,
+  "format_problems": [],
+  "problem_count": 0,
+  "caveat": "In-sample: the shipped models were trained through 2022-12-30, so 2022 RankIC is inflated. The honest out-of-sample numbers are the walk-forward folds (LightGBM 0.0583 avg / 2022 fold 0.0525; CatBoost 2022 holdout 0.0530; blend 2022 holdout 0.0539). This run is the end-to-end interface/format check over the full year."
+}

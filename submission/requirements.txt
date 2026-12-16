@@ -1,0 +1,8 @@
+# Runtime dependencies for inference.py / train.py (submission guide section 8).
+# The evaluation machine runs Python 3.11 with no GPU and no network access.
+lightgbm>=4.3,<5
+catboost>=1.2,<2
+numpy>=1.26,<3
+pandas>=2.2,<3.1
+pyarrow>=15,<22
+scipy>=1.11
